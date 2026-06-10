@@ -1,0 +1,17 @@
+<div class="box">
+    <div class="top">
+        <img src="assets/images/logo-dom-snapshot.svg" alt="">
+        <div class="text">
+            <h3>DevLens</h3>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Facilis a expedita, voluptatem voluptatibus rem dolores.</p>
+        </div>
+    </div>
+    <div class="bottom">
+        <button class="remove">remove</button>
+        <div class="switch-toggle">
+            <div class="circle"></div>
+        </div>
+    </div>
+</div>
+
+///////////////////////////////////////////////////////////////////////////
