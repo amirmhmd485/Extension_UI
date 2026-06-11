@@ -46,7 +46,6 @@ fetchingData().then((data) => {
         deleteItem(e , data);
     });
 })
-// end Fetching data
 
 function changeStatus(e , arr){
     if(e.target.classList.contains("switch-toggle")){
@@ -66,6 +65,28 @@ function changeStatus(e , arr){
         })
     }
 }
+// end Fetching data
+// start mode
+let iconMode = document.querySelector("header .container .right")
+let header = document.querySelector(".head-content .left h2")
+let iconImg = document.querySelector("header .container .right img")
+let isDark = false;
+iconMode.addEventListener("click" , function(e){
+    if(isDark){
+        document.body.classList.remove("dark")
+        header.style.color = "black"
+        iconImg.setAttribute("src" , "assets/images/icon-moon.svg")
+        isDark = false;
+    }
+    else{
+        document.body.classList.add("dark")
+        iconImg.setAttribute("src" , "assets/images/icon-sun.svg")
+        header.style.color = "white"
+        isDark = true;
+    }
+})
+// end mode
+
 // start filteration
 function filtering(data){
     allBtn.forEach((btn) => {
@@ -101,7 +122,6 @@ function deleteItem(e , arr){
         e.target.parentElement.parentElement.remove();
         let id = e.target.parentElement.parentElement.getAttribute("id")
         arr.splice(id , 1);
-        console.log(arr);
         stylingData(arr);
     }
 }
