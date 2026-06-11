@@ -40,7 +40,6 @@ body{
     height: 100vh;
     display: flex;
     flex-direction: column;
-    gap: 50px;
 }
 header{
     padding: 15px;
@@ -98,6 +97,9 @@ header{
                     &:hover{
                         background-color: var(--Red-500);
                         color: var(--Neutral-0);
+                    }
+                    &:focus{
+                        outline: none;
                     }
                     &:active{
                         transform: scale(0.9);
@@ -180,9 +182,12 @@ header{
                             border: 2px solid var(--Neutral-100);
                             transition: 0.5s;
                         }
-                        div.circle.active{
-                            transform: translateX(calc(100% + 10px));
-                        }
+                    }
+                    .switch-toggle.active{
+                        background-color: var(--Red-700);
+                    }
+                    .switch-toggle.active .circle{
+                        transform: translateX(calc(100% + 10px));
                     }
                 }
             }
